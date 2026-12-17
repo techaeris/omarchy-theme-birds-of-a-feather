@@ -138,6 +138,14 @@ omarchy-theme-set birds-of-a-feather
 
 #### 1. `PRS-Amber-Flight` Custom Cursor Pack (XCursor + Hyprcursor)
 
+<div align="center">
+  <img src="assets/cursor-preview.png" alt="PRS-Amber-Flight Custom Cursor Pack Preview — Bird-Wing Pick Pointer, Text, Grab, Resize & 8-Frame Rotating Golden Bird-Flight Wait Spinner" width="100%" />
+  <br />
+  <em>Dual multi-size XCursor (24/32/48px) &amp; native SVG Hyprcursor (<code>.hlc</code>) pack rendered on Deep Ebony Rosewood (<code>#120b0c</code>)</em>
+</div>
+
+<br />
+
 ```bash
 mkdir -p ~/.local/share/icons
 cp -a cursors/PRS-Amber-Flight ~/.local/share/icons/
