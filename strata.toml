@@ -1,0 +1,21 @@
+# Birds of a Feather - Paul's Flight — Custom Strata File Manager Palette
+# Strata follows Omarchy live via ~/.config/strata/settings.toml (mode = "omarchy"),
+# and this standalone palette registers "Birds of a Feather" in Strata's Your Themes library.
+
+[[themes]]
+id = "birds-of-a-feather"
+name = "Birds of a Feather"
+background = "#120b0c"
+surface = "#1d1113"
+text = "#ebe2d8"
+accent = "#d9a43b"
+danger = "#cf3a43"
+muted = "#291a1c"
+highlight = "#331619"
+border = "#8a7572"
+dim_text = "#9e8c87"
+syntax_keyword = "#d9a43b"
+syntax_string = "#7da178"
+syntax_constant = "#f0be59"
+syntax_type = "#6e96b8"
+syntax_preprocessor = "#cf3a43"

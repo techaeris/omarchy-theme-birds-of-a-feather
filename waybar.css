@@ -1,0 +1,11 @@
+/* Birds of a Feather - Paul's Flight — Waybar Bloodwood & Flamed Amber Palette */
+@define-color background #120b0c;
+@define-color surface #1d1113;
+@define-color foreground #ebe2d8;
+@define-color bright_foreground #f7f1e8;
+@define-color accent #d9a43b;
+@define-color accent_secondary #a8242c;
+@define-color selection #331619;
+@define-color muted #8a7572;
+@define-color critical #cf3a43;
+@define-color border #291a1c;

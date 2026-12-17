@@ -1,0 +1,56 @@
+/* Birds of a Feather - Paul's Flight — GTK 3 & GTK 4 Bloodwood & Flamed Amber Palette */
+@define-color background #120b0c;
+@define-color surface #1d1113;
+@define-color raised_surface #291a1c;
+@define-color burst_wine #331619;
+@define-color foreground #ebe2d8;
+@define-color warm_cream #f2eae0;
+@define-color pearl_inlay #f7f1e8;
+@define-color muted_rosewood #8a7572;
+@define-color rosewood_slate #9e8c87;
+@define-color flamed_amber #d9a43b;
+@define-color honey_amber #f0be59;
+@define-color bloodwood_crimson #a8242c;
+@define-color bright_crimson #cf3a43;
+@define-color abalone_sage #5e7d5a;
+@define-color bright_abalone #7da178;
+@define-color charcoal_blue #4f728f;
+@define-color steel_blue #6e96b8;
+@define-color plum_mahogany #944963;
+
+@define-color window_bg_color @background;
+@define-color window_fg_color @foreground;
+@define-color view_bg_color @background;
+@define-color view_fg_color @foreground;
+@define-color sidebar_bg_color @surface;
+@define-color sidebar_fg_color @foreground;
+@define-color headerbar_bg_color @surface;
+@define-color headerbar_fg_color @pearl_inlay;
+@define-color headerbar_border_color alpha(@flamed_amber, 0.26);
+@define-color card_bg_color @raised_surface;
+@define-color card_fg_color @foreground;
+@define-color popover_bg_color @surface;
+@define-color popover_fg_color @foreground;
+@define-color dialog_bg_color @surface;
+@define-color dialog_fg_color @foreground;
+
+@define-color accent_bg_color @flamed_amber;
+@define-color accent_fg_color @background;
+@define-color accent_color @honey_amber;
+@define-color destructive_bg_color @bloodwood_crimson;
+@define-color destructive_fg_color @pearl_inlay;
+@define-color success_bg_color @abalone_sage;
+@define-color success_fg_color @pearl_inlay;
+@define-color warning_bg_color @honey_amber;
+@define-color warning_fg_color @background;
+@define-color error_bg_color @bright_crimson;
+@define-color error_fg_color @pearl_inlay;
+
+@define-color theme_fg_color @foreground;
+@define-color theme_text_color @foreground;
+@define-color theme_bg_color @background;
+@define-color theme_base_color @background;
+@define-color theme_selected_bg_color @burst_wine;
+@define-color theme_selected_fg_color @pearl_inlay;
+@define-color insensitive_fg_color @muted_rosewood;
+@define-color borders alpha(@bloodwood_crimson, 0.34);

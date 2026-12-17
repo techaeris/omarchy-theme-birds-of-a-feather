@@ -1,0 +1,96 @@
+# Birds of a Feather - Paul's Flight — Bloodwood & Flamed Amber btop Theme
+# Deep Ebony Rosewood, Aged Mahogany, Flamed Amber Gold, Bloodwood Crimson & Honey Amber
+
+# Main background
+theme[main_bg]="#120b0c"
+
+# Main text color
+theme[main_fg]="#ebe2d8"
+
+# Title color for boxes
+theme[title]="#f7f1e8"
+
+# Highlight color for keyboard shortcuts
+theme[hi_fg]="#f0be59"
+
+# Background color of selected item in processes box
+theme[selected_bg]="#331619"
+
+# Foreground color of selected item in processes box
+theme[selected_fg]="#f7f1e8"
+
+# Color of inactive/disabled text
+theme[inactive_fg]="#8a7572"
+
+# Color of text appearing on top of graphs
+theme[graph_text]="#ebe2d8"
+
+# Background color of the percentage meters
+theme[meter_bg]="#291a1c"
+
+# Misc colors for processes box
+theme[proc_misc]="#9e8c87"
+
+# CPU, Memory, Network, Proc box outline colors
+theme[cpu_box]="#d9a43b"
+theme[mem_box]="#a8242c"
+theme[net_box]="#7da178"
+theme[proc_box]="#6e96b8"
+
+# Box divider line and small boxes line color
+theme[div_line]="#331619"
+
+# Temperature graph color (Bright Abalone -> Flamed Amber Gold -> Bright Crimson Burst)
+theme[temp_start]="#7da178"
+theme[temp_mid]="#d9a43b"
+theme[temp_end]="#cf3a43"
+
+# CPU graph colors (Bright Steel Blue -> Flamed Amber Gold -> Bright Honey Amber)
+theme[cpu_start]="#6e96b8"
+theme[cpu_mid]="#d9a43b"
+theme[cpu_end]="#f0be59"
+
+# Mem/Disk free meter
+theme[free_start]="#5e7d5a"
+theme[free_mid]="#7da178"
+theme[free_end]="#9fb0b2"
+
+# Mem/Disk cached meter
+theme[cached_start]="#4f728f"
+theme[cached_mid]="#6e96b8"
+theme[cached_end]="#9fb0b2"
+
+# Mem/Disk available meter
+theme[available_start]="#d9a43b"
+theme[available_mid]="#f0be59"
+theme[available_end]="#cf3a43"
+
+# Mem/Disk used meter (Flamed Amber Gold -> Bloodwood Crimson -> Bright Crimson Burst)
+theme[used_start]="#d9a43b"
+theme[used_mid]="#a8242c"
+theme[used_end]="#cf3a43"
+
+# Download graph colors (Flamed Amber Gold -> Bright Honey Amber -> Bright Crimson Burst)
+theme[download_start]="#d9a43b"
+theme[download_mid]="#f0be59"
+theme[download_end]="#cf3a43"
+
+# Upload graph colors (Charcoal Burst Blue -> Bright Steel Blue -> Brushed Chrome)
+theme[upload_start]="#4f728f"
+theme[upload_mid]="#6e96b8"
+theme[upload_end]="#9fb0b2"
+
+# Process box color gradient
+theme[process_start]="#6e96b8"
+theme[process_mid]="#d9a43b"
+theme[process_end]="#cf3a43"
+
+# Graph gradient colors
+theme[gradient_color_0]="#120b0c"
+theme[gradient_color_1]="#1d1113"
+theme[gradient_color_2]="#291a1c"
+theme[gradient_color_3]="#331619"
+theme[gradient_color_4]="#a8242c"
+theme[gradient_color_5]="#d9a43b"
+theme[gradient_color_6]="#f0be59"
+theme[gradient_color_7]="#f7f1e8"

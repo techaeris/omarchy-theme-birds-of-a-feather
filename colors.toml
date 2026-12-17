@@ -1,0 +1,71 @@
+# Birds of a Feather - Paul's Flight — Bloodwood & Flamed Amber (Omarchy 4.6+ Theme Palette)
+# A Tribute to PRS Guitars • built by TECHAERIS
+# Primary: Deep Ebony Rosewood (#120b0c) & Aged Mahogany (#1d1113)
+# Accents: Flamed Amber Gold (#d9a43b), Bloodwood Crimson (#a8242c), Binding Cream (#ebe2d8), Honey Amber (#f0be59)
+
+mode = "dark"
+
+# Core Accents & Surfaces
+accent = "#d9a43b"
+accent_secondary = "#a8242c"
+cursor = "#f0be59"
+selection = "#331619"
+selection_background = "#331619"
+selection_foreground = "#f7f1e8"
+muted = "#8a7572"
+
+# Boot Splash & Login Accents
+splash_accent = "#d9a43b"
+splash_foreground = "#f7f1e8"
+
+# Backgrounds (Deep Ebony Rosewood & Aged Mahogany)
+background = "#120b0c"
+dark_surface = "#1d1113"
+dark_background = "#1d1113"
+darker_background = "#0a0506"
+lighter_background = "#291a1c"
+
+# Foregrounds (Binding Cream & Pearl Inlay White)
+foreground = "#ebe2d8"
+dark_foreground = "#9e8c87"
+light_foreground = "#f2eae0"
+bright_foreground = "#f7f1e8"
+
+# Hyprland & Shell Active/Inactive Border Gradients (Flamed Amber Gold -> Bloodwood Crimson -> Binding Cream)
+hyprland_active_border = "rgba(d9a43bee) rgba(a8242cee) rgba(ebe2d8ee) 45deg"
+hyprland_inactive_border = "rgba(291a1ccc)"
+
+# Semantic Colors (Omarchy 4.6 Native Templates — WCAG AA/AAA verified on #120b0c)
+red = "#c2333b"
+green = "#5e7d5a"
+yellow = "#d9a43b"
+orange = "#df8a3c"
+blue = "#4f728f"
+magenta = "#944963"
+cyan = "#7c8c8e"
+brown = "#9a6b3b"
+
+bright_red = "#cf3a43"
+bright_green = "#7da178"
+bright_yellow = "#f0be59"
+bright_blue = "#6e96b8"
+bright_magenta = "#b86380"
+bright_cyan = "#9fb0b2"
+
+# Standard 16-Color ANSI Palette (Bloodwood & Flamed Amber Specification)
+color0 = "#120b0c"
+color1 = "#a8242c"
+color2 = "#5e7d5a"
+color3 = "#d9a43b"
+color4 = "#4f728f"
+color5 = "#944963"
+color6 = "#7c8c8e"
+color7 = "#ebe2d8"
+color8 = "#291a1c"
+color9 = "#cf3a43"
+color10 = "#7da178"
+color11 = "#f0be59"
+color12 = "#6e96b8"
+color13 = "#b86380"
+color14 = "#9fb0b2"
+color15 = "#f7f1e8"

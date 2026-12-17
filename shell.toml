@@ -1,0 +1,126 @@
+# Birds of a Feather - Paul's Flight — Omarchy 4.6 Shell Theme (Bar, Launcher, Menus, Notifications, Lockscreen, OSD)
+# Deep Ebony Rosewood & Aged Mahogany surfaces, Binding Cream typography,
+# Flamed Amber Gold & Bloodwood Crimson accents, Burst Wine selections, and Bright Crimson alerts.
+
+[bar]
+background       = "#120b0c"
+background-alpha = 0.94
+text             = "#ebe2d8"
+active           = "#d9a43b"
+scale-with-font  = true
+size-horizontal  = 26
+size-vertical    = 28
+
+[hyprland]
+active-border            = "rgba(d9a43bee) rgba(a8242cee) rgba(ebe2d8ee) 45deg"
+active-border-foreground = "rgba(d9a43bee) rgba(a8242cee) 45deg"
+
+[controls]
+normal-color        = "#ebe2d8"
+normal-fill-alpha   = 0.05
+normal-border       = "#8a7572"
+normal-border-width = 1
+normal-border-alpha = 0.40
+
+hover-cursor-color        = "#f0be59"
+hover-cursor-fill-alpha   = 0.12
+hover-cursor-border       = "#d9a43b"
+hover-cursor-border-width = 1
+hover-cursor-border-alpha = 0.58
+
+focus-color        = "#d9a43b"
+focus-fill-alpha   = 0.14
+focus-border       = "#f0be59"
+focus-border-width = 1
+focus-border-alpha = 0.68
+
+selected-color        = "#331619"
+selected-fill-alpha   = 0.72
+selected-border       = "#d9a43b"
+selected-border-width = 1
+selected-border-alpha = 0.85
+
+pressed-fill-alpha   = 0.30
+selection-fill-alpha = 0.54
+
+[popups]
+background       = "#1d1113"
+background-alpha = 0.96
+text             = "#ebe2d8"
+border           = "hyprland.active-border"
+border-alpha     = 1.0
+
+[tooltip]
+background       = "#1d1113"
+background-alpha = 0.97
+text             = "#f7f1e8"
+border           = "hyprland.active-border-foreground"
+border-alpha     = 1.0
+
+[notifications]
+background       = "#1d1113"
+background-alpha = 0.96
+text             = "#ebe2d8"
+border           = "hyprland.active-border"
+border-alpha     = 1.0
+countdown        = "#d9a43b"
+
+[launcher]
+background                = "#120b0c"
+background-alpha          = 0.96
+text                      = "#ebe2d8"
+border                    = "hyprland.active-border"
+border-alpha              = 1.0
+scrim                     = "#0a0506"
+scrim-alpha               = 0.68
+selected-background       = "#331619"
+selected-background-alpha = 0.78
+selected-text             = "#f7f1e8"
+selected-border           = "#d9a43b"
+selected-border-alpha     = 0.85
+
+[menu]
+background                = "#120b0c"
+background-alpha          = 0.96
+text                      = "#ebe2d8"
+border                    = "hyprland.active-border-foreground"
+border-alpha              = 1.0
+scrim                     = "#0a0506"
+scrim-alpha               = 0.68
+selected-background       = "#331619"
+selected-background-alpha = 0.78
+selected-text             = "#f7f1e8"
+selected-border           = "#f0be59"
+selected-border-alpha     = 0.78
+
+[polkit]
+background       = "#1d1113"
+background-alpha = 0.98
+text             = "#ebe2d8"
+text-error       = "#cf3a43"
+border           = "hyprland.active-border"
+border-error     = "#a8242c"
+border-alpha     = 1.0
+scrim            = "#0a0506"
+scrim-alpha      = 0.72
+accent           = "#d9a43b"
+
+[lock]
+background       = "#120b0c"
+background-alpha = 0.88
+text             = "#f7f1e8"
+placeholder      = "#8a7572"
+text-error       = "#cf3a43"
+border           = "rgba(d9a43bee) rgba(a8242cee) 45deg"
+border-active    = "hyprland.active-border"
+border-error     = "#a8242c"
+border-alpha     = 1.0
+selection        = "#d9a43b"
+selection-alpha  = 0.45
+
+[image-picker]
+text                    = "#ebe2d8"
+selected-border         = "#d9a43b"
+selected-border-alpha   = 1.0
+unselected-border       = "#8a7572"
+unselected-border-alpha = 0.40
