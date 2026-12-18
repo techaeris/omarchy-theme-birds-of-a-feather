@@ -161,6 +161,16 @@ cp fastfetch/prs-birds.txt fastfetch/config.jsonc ~/.config/fastfetch/
 
 #### 3. Lockscreen Explorer QML Designs (`PRSShowcase.qml` & `PRSFlight.qml`)
 
+| Centered Showcase (`PRSShowcase.qml`) | Asymmetric Paul's Flight (`PRSFlight.qml`) |
+| :---: | :---: |
+| ![PRSShowcase Lockscreen](assets/lockscreen-prs-showcase.webp) | ![PRSFlight Lockscreen](assets/lockscreen-prs-flight.webp) |
+
+<div align="center">
+  <em>Two optional Lockscreen Explorer presets: Centered Crimson &amp; Ivory Showcase over Plate 16 &amp; Asymmetric Bottom-Left Paul's Flight with Fretboard Bird-Inlay Strip over Plate 02</em>
+</div>
+
+<br />
+
 ```bash
 mkdir -p ~/.config/omarchy/lock-designs
 cp lock-designs/PRSShowcase.qml lock-designs/PRSFlight.qml ~/.config/omarchy/lock-designs/
