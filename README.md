@@ -177,6 +177,22 @@ cp lock-designs/PRSShowcase.qml lock-designs/PRSFlight.qml ~/.config/omarchy/loc
 omarchy-shell lock rescanDesigns
 ```
 
+#### 4. Custom ASCII Screensaver
+
+<div align="center">
+  <img src="assets/screensaver-preview.webp" alt="Birds of a Feather — Paul's Flight Custom ASCII Screensaver Preview" width="100%" />
+  <br />
+  <em>Custom Omarchy 4.6+ UTF-8 block-art screensaver (<code>screensaver/screensaver.txt</code>) featuring a soaring PRS fretboard-inlay-inspired bird silhouette, diamond fret binding rule, and sculpted <code>BIRDS OF A FEATHER</code> wordmark</em>
+</div>
+
+<br />
+
+```bash
+mkdir -p ~/.config/omarchy/branding
+cp screensaver/screensaver.txt ~/.config/omarchy/branding/screensaver.txt
+omarchy launch screensaver force
+```
+
 ---
 
 ## License & Attribution
